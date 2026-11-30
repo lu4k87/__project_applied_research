@@ -1,6 +1,6 @@
 # Projekt-Regeln (Applied Research)
 
-Ergänzt die gemeinsamen Regeln aller Projekte (`~/.claude/CLAUDE.md` → `~/ai_dev_workflow_global/rules/RULES.md`, gleiche Abschnittsnummern); bei Widerspruch gilt diese Datei, Sicherheit (§0) hat immer Vorrang. Angelegt am 2026-10-19 mit `~/ai_dev_workflow_global/bin/projects.py new`.
+Ergänzt die gemeinsamen Regeln aller Projekte (`~/.claude/CLAUDE.md` → `~/mk_dev/ai_dev_workflow_global/rules/RULES.md`, gleiche Abschnittsnummern); bei Widerspruch gilt diese Datei, Sicherheit (§0) hat immer Vorrang. Angelegt am 2026-10-19 mit `~/mk_dev/ai_dev_workflow_global/bin/projects.py new`.
 
 ## 0. Sicherheit
 - **Arbeitsstand des Users nicht anfassen:** läuft beim User ein Server auf Port 8096, eigene Tests auf anderem Port.
@@ -21,10 +21,10 @@ Ergänzt die gemeinsamen Regeln aller Projekte (`~/.claude/CLAUDE.md` → `~/ai_
 | `TODOS.md` | offene Punkte aller Teilprojekte (Backlog) |
 | `AGENTS.md` | diese Regeln (`GEMINI.md` = Link darauf) |
 | `.claude/memory/` | Projekt-Memory, Index `MEMORY.md` (Claude lädt ihn selbst, Codex/Gemini lesen ihn zu Beginn) |
-| Schatzkammer `~/ai_dev_workflow_global/__treasury__allprojects/applied_research/` | Vorschauen, Varianten, Ideen (nicht hier im Repo) |
+| Schatzkammer `~/mk_dev/ai_dev_workflow_global/__treasury__allprojects/applied_research/` | Vorschauen, Varianten, Ideen (nicht hier im Repo) |
 
 ## 5. Arbeitsweise
-- **Start:** `python3 -m http.server 8096 -d ~/__project_applied_research` → `http://localhost:8096/projekt-a-materialfluss/karte/`.
+- **Start:** `python3 -m http.server 8096 -d ~/mk_dev/__project_applied_research` → `http://localhost:8096/projekt-a-materialfluss/karte/`.
 - **Karten-Aufnahmen:** WebGL (MapLibre) erscheint nur mit `Page.captureScreenshot` ohne `captureBeyondViewport`; Karte vorher ins Bild scrollen, `clip` in Seitenkoordinaten (`+ scrollY`); fertig, wenn `.geo-map[data-ready]`.
 - **Prüfungen (Definition of Done):** Headless Chrome mit eigenem Profil – hell + dunkel, 1280 px und 360 px, keine Konsolenfehler, Selbsttest der Seite 6/6 bestanden; bei Konten zusätzlich `api-test.html` alle Tests bestanden; Klicks auf Firma, Suche, Lücken, Reiter, Szenario, Persona; Endzustand mit `--force-prefers-reduced-motion` ansehen (dann keine bewegten Punkte).
-- **Commit + Push:** direkt in diesem Repo (`git@github.com:lu4k87/__project_applied_research.git`, privat), Skill `commit`; Liste aller Projekte: `~/ai_dev_workflow_global/config/projects.yaml`.
+- **Commit + Push:** direkt in diesem Repo (`git@github.com:lu4k87/__project_applied_research.git`, privat), Skill `commit`; Liste aller Projekte: `~/mk_dev/ai_dev_workflow_global/config/projects.yaml`.

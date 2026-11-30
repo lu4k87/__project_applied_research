@@ -10,4 +10,4 @@ Nach jeder Änderung an `Praesentation/folien/` immer **alle** Folien-URLs nenne
 
 **Why:** Der User (2026-11-18): „gib immer beide folien urls!“. Er hatte nachgefragt, weil nur eine Folie verlinkt war.
 
-**How to apply:** Läuft der Server auf 8096 nicht, `python3 -m http.server 8096 -d ~/__project_applied_research` starten und vorher auf HTTP 200 prüfen; je Folie eine `🌐 **Seite öffnen:**`-Zeile. Siehe auch [[app-architektur-datenmodell]].
+**How to apply:** Läuft der Server auf 8096 nicht, `python3 -m http.server 8096 -d ~/mk_dev/__project_applied_research` starten und vorher auf HTTP 200 prüfen; je Folie eine `🌐 **Seite öffnen:**`-Zeile. Siehe auch [[app-architektur-datenmodell]].

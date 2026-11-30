@@ -17,7 +17,7 @@ Löst seit 2026-10-22 die Materialflusskarte Kehrum unter derselben Adresse ab (
 ## Seite öffnen
 
 ```bash
-python3 -m http.server 8096 -d ~/__project_applied_research
+python3 -m http.server 8096 -d ~/mk_dev/__project_applied_research
 # → http://localhost:8096/projekt-a-materialfluss/karte/
 ```
 
